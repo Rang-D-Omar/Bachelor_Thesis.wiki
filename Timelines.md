@@ -8,9 +8,9 @@ Since I am still waiting for an answer from the "Prüfungsausschuss", I will put
 * Find more literature
 * Set up Zotero for management
 * Define research goals and plan survey:
-* * research questions
-* * Meta data collected
-* * How should the rating/scale be?
+  * research questions
+  * Meta data collected
+  * How should the rating/scale be?
 
 
 ### Week 2-3 (24.11.2025 - 07.12.2025)
