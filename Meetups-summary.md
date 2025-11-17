@@ -11,3 +11,4 @@
   * Read the literature
   * Find new literature
   * Zotero
+  * Apply for extension (Prüfungsausschuss)
